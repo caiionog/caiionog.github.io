@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caio Nogueira — Portfólio</title>
+  <meta name="description" content="Portfólio de estudante de Engenharia de Software." />
+
+  <!-- Fontes: Orbitron (display), Chakra Petch (texto), JetBrains Mono (código/labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Chakra+Petch:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- barra de progresso decorativa no topo, estilo "compilando" -->
+  <div class="scanline" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-bracket">&lt;</span>SN<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#sobre">sobre</a>
+        <a href="#projetos">projetos</a>
+        <a href="#contato">contato</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro" aria-pressed="false">
+        <span class="toggle-track">
+          <span class="toggle-thumb"></span>
+        </span>
+        <span class="toggle-label" data-mode>escuro</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero wrap" id="sobre">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="prompt">$</span> whoami</p>
+        <h1 class="hero-name">Caio Nogueira</h1>
+        <p class="hero-role">Estudante de Engenharia de Software</p>
+        <p class="hero-summary">
+          Estou no quarto semestre de graduação em Engenharia de Software na Unb. 
+          Comecei meus estudos com Python, explorei frameworks como Flask e Django, realizei alguns projetos interessantes nessa linguagem. 
+          Posteriormente comecei a estudar Java e C na Universidade.
+        </p>
+        <div class="hero-links">
+          <a class="btn btn-primary" href="#projetos">ver projetos</a>
+          <a class="btn btn-ghost" href="#contato">contato</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="images/profile.png" alt="Foto de Seu Nome" id="profile-photo" />
+        </div>
+        <span class="frame-tag">// foto</span>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact wrap" id="contato">
+      <p class="section-eyebrow"><span class="prompt">$</span> cat contato.txt</p>
+      <h2 class="section-title">Vamos conversar</h2>
+      <p class="contact-text">
+        Aberto a oportunidades de estágio e colaborações em projetos.
+      </p>
+      <div class="contact-links">
+        <a href="https://github.com/caiionog" target="_blank" rel="noopener">github</a>
+        <a href="https://linkedin.com/in/caiionog" target="_blank" rel="noopener">linkedin</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> caiionog — feito com <span class="heart">&lt;/&gt;</span></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
