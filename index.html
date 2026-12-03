@@ -3,173 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Caio Nogueira — Engenharia de Software na UnB</title>
-  <meta name="description" content="Portfólio de Caio Nogueira, estudante de Engenharia de Software na Universidade de Brasília. Projetos: AvaliaUnB e Habitus." />
-  <meta property="og:title" content="Caio Nogueira — Portfólio" />
-  <meta property="og:description" content="Estudante de Engenharia de Software na UnB. Projetos: AvaliaUnB e Habitus." />
+  <title>caio nogueira</title>
+  <meta name="description" content="caio nogueira, engenharia de software na unb." />
+  <meta property="og:title" content="caio nogueira" />
+  <meta property="og:description" content="engenharia de software na unb." />
   <meta property="og:image" content="https://github.com/caiionog.png" />
-  <meta name="theme-color" content="#1d3fb8" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231d3fb8'/%3E%3Cpath d='M0 0a100 100 0 0 1 100 100H0z' fill='%23f3f5f9'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0f0e10" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23e5383b'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
 </head>
 <body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-
   <header class="topo">
-    <div class="largura topo-linha">
-      <a class="marca" href="#inicio" data-aba-link="inicio">
-        <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" /><path d="M0 0a100 100 0 0 1 100 100H0z" /></svg>
-        <span>Caio Nogueira</span>
-      </a>
-
-      <nav class="abas" aria-label="Seções">
-        <a href="#inicio" data-aba-link="inicio">Início</a>
-        <a href="#projetos" data-aba-link="projetos">Projetos</a>
-      </nav>
-
-      <div class="redes">
-        <a href="https://github.com/caiionog" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/caiionog" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
+    <a class="marca" href="#inicio">cn<span>.</span></a>
+    <nav class="abas" aria-label="seções">
+      <a href="#inicio" data-aba-link="inicio">início</a>
+      <a href="#projetos" data-aba-link="projetos">projetos</a>
+    </nav>
   </header>
 
-  <main id="conteudo">
-
-    <!-- ABA: INÍCIO -->
-    <section class="aba" id="inicio" data-aba="inicio" aria-labelledby="titulo-inicio">
-      <div class="largura heroi">
-        <div class="heroi-texto">
-          <h1 id="titulo-inicio" class="nome">Caio<br />Nogueira</h1>
-          <p class="curso">Engenharia de Software<br /><span>Universidade de Brasília</span></p>
-          <p class="bio">
-            Estou na graduação em Engenharia de Software na UnB. Comecei por Python,
-            com Flask e Django, e na universidade passei por Java e C. Hoje divido
-            o tempo entre o AvaliaUnB, feito em equipe na disciplina de Métodos de
-            Desenvolvimento de Software, e o Habitus, um app de treino e dieta que
-            estou construindo sozinho.
-          </p>
-          <div class="acoes">
-            <a class="botao botao-cheio" href="#projetos" data-aba-link="projetos">Ver projetos</a>
-            <a class="botao" href="https://github.com/caiionog" target="_blank" rel="noopener">Perfil no GitHub</a>
-          </div>
-        </div>
-
-        <figure class="painel">
-          <div class="quadro">
-          <div class="azulejos" id="azulejos" role="group" aria-label="Painel de azulejos. Clique em um azulejo para girá-lo."></div>
-          <div class="retrato">
-            <img
-              src="https://github.com/caiionog.png?size=460"
-              onerror="this.onerror=null;this.src='images/profile.webp'"
-              width="460" height="460"
-              alt="Foto de perfil de Caio Nogueira no GitHub" />
-          </div>
-          </div>
-          <figcaption>
-            Azulejos no espírito de Athos Bulcão, que desenhou painéis para a UnB e
-            deixava os operários montarem as peças como quisessem. Clique para girar.
-          </figcaption>
-        </figure>
-      </div>
-
-      <div class="largura faixa">
-        <div>
-          <h2>Ferramentas que uso</h2>
-          <p>Python, Flask, Django, Java, C, JavaScript, TypeScript, React, PostgreSQL, Supabase, Docker e Git.</p>
-        </div>
-        <div>
-          <h2>Agora</h2>
-          <p>Construindo o Habitus e mantendo o AvaliaUnB. Aberto a estágio e a colaborar em projetos.</p>
-        </div>
-      </div>
+  <main>
+    <section class="aba inicio" id="inicio" data-aba="inicio">
+      <img class="foto"
+        src="https://github.com/caiionog.png?size=320"
+        onerror="this.onerror=null;this.src='images/profile.webp'"
+        width="160" height="160" alt="foto de caio nogueira" />
+      <h1>caio nogueira</h1>
+      <p class="curso">engenharia de software <span>/</span> unb</p>
+      <ul class="redes">
+        <li><a href="https://github.com/caiionog" target="_blank" rel="noopener">github</a></li>
+        <li><a href="https://linkedin.com/in/caiionog" target="_blank" rel="noopener">linkedin</a></li>
+        <li><a href="#projetos">projetos</a></li>
+      </ul>
     </section>
 
-    <!-- ABA: PROJETOS -->
-    <section class="aba" id="projetos" data-aba="projetos" aria-labelledby="titulo-projetos">
-      <div class="largura">
-        <header class="projetos-topo">
-          <h1 id="titulo-projetos">Projetos</h1>
-          <p>Dois projetos em que trabalho agora: um de equipe, já no ar para os estudantes da UnB, e um pessoal, em construção.</p>
-        </header>
+    <section class="aba projetos" id="projetos" data-aba="projetos">
+      <h1>projetos</h1>
 
-        <article class="projeto">
-          <div class="projeto-texto">
-            <p class="projeto-estado">No ar &middot; projeto de equipe, MDS 2026/2</p>
-            <h2>AvaliaUnB</h2>
-            <p class="projeto-resumo">
-              Site para consultar, comparar e avaliar professores e disciplinas da UnB
-              antes da matrícula. As notas seguem cinco critérios: didática, clareza,
-              organização, disponibilidade e dificuldade.
-            </p>
-            <h3>O que eu fiz</h3>
-            <ul>
-              <li>Organizei o backlog e as sprints da equipe, com o modelo de tarefa e os critérios de pronto.</li>
-              <li>Fiz o login com Google, o controle de sessão e a configuração do Supabase.</li>
-              <li>Escrevi a primeira versão do coletor de dados do SIGAA e a atualização semestral pelo GitHub Actions.</li>
-              <li>Entreguei a busca com autocompletar, favoritos, denúncia de comentários e o gráfico de evolução por semestre.</li>
-            </ul>
-            <p class="stack">Python, Flask, Supabase (PostgreSQL), Selenium, Docker, MkDocs</p>
-            <div class="acoes">
-              <a class="botao botao-cheio" href="https://avaliaunb.com.br/" target="_blank" rel="noopener">Abrir o AvaliaUnB</a>
-              <a class="botao" href="https://github.com/unb-mds/2026-2-AvaliaUnB" target="_blank" rel="noopener">Código no GitHub</a>
-            </div>
-          </div>
+      <article class="projeto">
+        <div class="projeto-cabeca">
+          <h2>avaliaunb</h2>
+          <span class="estado">no ar</span>
+        </div>
+        <p>avaliações de professores e disciplinas da unb.</p>
+        <p class="stack">python · flask · supabase</p>
+        <div class="links">
+          <a href="https://avaliaunb.com.br/" target="_blank" rel="noopener">site</a>
+          <a href="https://github.com/unb-mds/2026-2-AvaliaUnB" target="_blank" rel="noopener">código</a>
+        </div>
+      </article>
 
-          <div class="projeto-visual visual-avalia" aria-hidden="true">
-            <img class="chapeu" src="images/avaliaunb-logo.png" alt="" width="186" height="124" />
-            <dl class="criterios">
-              <div><dt>Didática</dt><dd style="--v:.86"></dd></div>
-              <div><dt>Clareza</dt><dd style="--v:.74"></dd></div>
-              <div><dt>Organização</dt><dd style="--v:.92"></dd></div>
-              <div><dt>Disponibilidade</dt><dd style="--v:.63"></dd></div>
-              <div><dt>Dificuldade</dt><dd style="--v:.48"></dd></div>
-            </dl>
-          </div>
-        </article>
-
-        <article class="projeto">
-          <div class="projeto-texto">
-            <p class="projeto-estado projeto-estado-novo">Em construção &middot; projeto pessoal</p>
-            <h2>Habitus</h2>
-            <p class="projeto-resumo">
-              App de musculação, dieta e evolução corporal que funciona no celular e no
-              computador, mesmo sem internet. <em>Habitus</em>, em latim, é o porte e a
-              condição do corpo.
-            </p>
-            <h3>O que ele faz</h3>
-            <ul>
-              <li>Check-in diário de fadiga, dor e sono que vira uma nota de prontidão para o treino.</li>
-              <li>Registro de séries com carga, repetições e RIR, e periodização em mesociclos.</li>
-              <li>Plano de dieta automático que cabe no orçamento e segue o objetivo.</li>
-              <li>Um personagem desenhado em SVG que muda junto com o seu corpo, e conquistas que dão itens para ele.</li>
-            </ul>
-            <p class="stack">React, TypeScript, Vite, Tailwind CSS, Dexie (offline), Supabase, Cloudflare</p>
-            <div class="acoes">
-              <a class="botao botao-cheio" href="https://habitus.caio-alves-nog.workers.dev" target="_blank" rel="noopener">Abrir o Habitus</a>
-            </div>
-          </div>
-
-          <div class="projeto-visual visual-habitus">
-            <img src="images/habitus.webp" width="1600" height="848" loading="lazy"
-              alt="Quatro telas do Habitus: o resumo do dia, o cadastro da gordura corporal, a escolha da meta de físico e o registro de um treino." />
-          </div>
-        </article>
-      </div>
+      <article class="projeto">
+        <div class="projeto-cabeca">
+          <h2>habitus</h2>
+          <span class="estado estado-dev">em construção</span>
+        </div>
+        <p>app de treino, dieta e evolução corporal.</p>
+        <p class="stack">react · typescript · supabase</p>
+        <div class="links">
+          <a href="https://habitus.caio-alves-nog.workers.dev" target="_blank" rel="noopener">app</a>
+        </div>
+        <img class="captura" src="images/habitus.webp" width="1600" height="848" loading="lazy"
+          alt="telas do habitus: resumo do dia, cadastro, meta e registro de treino" />
+      </article>
     </section>
   </main>
 
-  <footer class="rodape">
-    <div class="largura rodape-linha">
-      <p>Caio Nogueira, Brasília</p>
-      <p><a href="https://github.com/caiionog/caiionog.github.io" target="_blank" rel="noopener">Código deste site</a></p>
-    </div>
-  </footer>
+  <footer class="rodape">brasília, 2026</footer>
 
-  <script src="js/script.js?v=2"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>
